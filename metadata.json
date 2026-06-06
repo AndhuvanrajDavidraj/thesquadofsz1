@@ -1,0 +1,6 @@
+{
+  "name": "TVS Aftermarket South Zone Portal",
+  "description": "Executive dashboard, operational command center, and live stock tracking matrix for 41 regional aftermarket distributors.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
